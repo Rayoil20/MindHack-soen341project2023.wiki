@@ -6,9 +6,9 @@ User can input:
 - Email address
 - Relevant work experience (description, duration, tasks)
 - And option to upload CV
-- User can filter jobs by:
 
-# Types of jobs
+#User can filter jobs by:
+- Types of jobs
 - Location
 - Salary
 - Employment duration
