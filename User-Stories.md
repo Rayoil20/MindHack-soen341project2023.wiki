@@ -1,13 +1,13 @@
-Student/Candidate:
-User can input:
+# Student/Candidate:
 
-# Name
+### User can input:
+- Name
 - Contact information
 - Email address
 - Relevant work experience (description, duration, tasks)
 - And option to upload CV
 
-# User can filter jobs by
+### User can filter jobs by
 - Types of jobs
 - Location
 - Salary
