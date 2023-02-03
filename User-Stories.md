@@ -23,5 +23,5 @@
 # Admin
 - User has access to all job postings and user profiles.
 - User can not have access to password
-- User can check if any issues have been submitted by both parties regarding the functionality of the website. (** On the website, to allow the students or employer to notify about any bugs **)
+- User can check if any issues have been submitted by both parties regarding the functionality of the website. (**On the website, to allow the students or employer to notify about any bugs**)
 - User might need access to update and enhance the website or increase security for suspected or actual breaches to the platform.
