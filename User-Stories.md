@@ -6,6 +6,7 @@
 - Email address
 - Relevant work experience (description, duration, tasks)
 - And option to upload CV
+- User can submit report issues about functionality through the website.
 
 ### User can filter jobs by
 - Types of jobs
@@ -19,6 +20,7 @@
 - User will be able to post available positions for jobs.
 - When a submission is received, it will be sorted into two categories, students or candidates.
 - Option to confirm or deny a job application (sends an email back out to recipient).
+- User can submit report issues about functionality through the website.
 
 # Admin
 - User has access to all job postings and user profiles.
