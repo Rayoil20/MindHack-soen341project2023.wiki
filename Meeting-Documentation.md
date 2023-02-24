@@ -16,7 +16,7 @@ In this second meeting, we have finalized the required documents that we have to
 [Mind.Hack_Sprint.1_MeetingNumber.2_23-02-01.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/10825999/Mind.Hack_Sprint.1_MeetingNumber.2_23-02-01.docx)
 # Meeting 3 - 2023/02/20
 ## Participants: All team members
-## Duration: 45n min
+## Duration: 45 min
 ## Topics
 ## Outputs
 ## Official Meeting Document
