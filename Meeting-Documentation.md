@@ -1,4 +1,4 @@
-# Meeting 1 -2023/01/24 
+# Meeting 1 - 2023/01/24 
 ## Participants: All team members
 ## Duration: 60 min
 ## Topics 
@@ -6,7 +6,7 @@ The first meeting was mainly focused on creating the GitHub Repository for our p
 ## Outputs
 ## Official Meeting Document
 [Mind.Hack_Sprint.1_MeetingNumber.1_23-01-24.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/10825993/Mind.Hack_Sprint.1_MeetingNumber.1_23-01-24.docx)
-# Meeting 2 -2023/02/1
+# Meeting 2 - 2023/02/1
 ## Participants: All team members
 ## Duration: 40 min
 ## Topics
@@ -14,8 +14,9 @@ In this second meeting, we have finalized the required documents that we have to
 ## Outputs
 ## Official Meeting Document
 [Mind.Hack_Sprint.1_MeetingNumber.2_23-02-01.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/10825999/Mind.Hack_Sprint.1_MeetingNumber.2_23-02-01.docx)
-# Meeting 3 -2023/02/20
+# Meeting 3 - 2023/02/20
 ## Participants: All team members
-## Duration
+## Duration: 45n min
 ## Topics
 ## Outputs
+## Official Meeting Document
