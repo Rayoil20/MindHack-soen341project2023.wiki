@@ -4,4 +4,13 @@
 ## Duration
 ## Topics
 ## Outputs
-# Meeting 2 -2023/02/17
+# Meeting 2 -2023/02/10
+## Participants: All team members
+## Duration
+## Topics
+## Outputs
+# Meeting 3 -2023/02/20
+## Participants: All team members
+## Duration
+## Topics
+## Outputs
