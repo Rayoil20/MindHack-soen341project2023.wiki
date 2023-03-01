@@ -26,7 +26,7 @@ Throughout, this meeting, we have discussed what each team member must implement
 In this second meeting, we have passed a couple of hours trying to create a database using Atlas MongoDB and trying to connect that database to our project. We still have to work on linking the frontend and backend of this project. 
 ## Official Meeting Document
 [Meeting_Documentation_4 (1).docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/10866058/Meeting_Documentation_4.1.docx)
-# Meeting 5 - 2023/02/16
+# Meeting 5 - 2023/02/27
 ## Participants: Lara Louka - Michel Kandalaft - Ryan Kattoura - Sophie Hajjar
 ## Duration: 120 min
 ## Topics
