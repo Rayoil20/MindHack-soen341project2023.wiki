@@ -3,7 +3,6 @@
 ## Duration: 60 min
 ## Topics 
 The first meeting was mainly focused on creating the GitHub Repository for our project as well as adding the team members to this repository.  We have also started discussing what programming languages we are going to use for the frontend and backend process of the website. We have limited our brainstorming down to React including HTML and CSS for the frontend portion as well as JavaScript or PHP. for the backend portion of the project. Finally, we settled the workload for each team member that must be completed before the submission deadline for Sprint #1. 
-## Outputs
 ## Official Meeting Document
 [Mind.Hack_Sprint.1_MeetingNumber.1_23-01-24.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/10825993/Mind.Hack_Sprint.1_MeetingNumber.1_23-01-24.docx)
 # Meeting 2 - 2023/02/1
@@ -11,13 +10,26 @@ The first meeting was mainly focused on creating the GitHub Repository for our p
 ## Duration: 40 min
 ## Topics
 In this second meeting, we have finalized the required documents that we have to submit in Sprint #1 as well as organized the files for the submission. We have also started discussing our plan for completing this career service application throughout the semester.
-## Outputs
 ## Official Meeting Document
 [Mind.Hack_Sprint.1_MeetingNumber.2_23-02-01.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/10825999/Mind.Hack_Sprint.1_MeetingNumber.2_23-02-01.docx)
-# Meeting 3 - 2023/02/20
-## Participants: All team members
+# Meeting 3 - 2023/02/06
+## Participants: Lara Louka - Michel Kandalaft - Ryan Kattoura - Sophie Hajjar
 ## Duration: 45 min
 ## Topics
-## Outputs
+Throughout, this meeting, we have discussed what each team member must implement for Sprint #2. We have discussed as well who’s working on the frontend and backend for this project. We have spent a lot of time thinking and debating on which language we should use for the frontend and backend. We have settled for using React and JavaScript for frontend and MongoDB for the backend. Finally, for the database, we have decided to use MongoDB Atlas to connect our project to a database. 
 ## Official Meeting Document
 [Meeting_Documentation_3.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/10866035/Meeting_Documentation_3.docx)
+# Meeting 4 - 2023/02/16
+## Participants: All members
+## Duration: 30 min
+## Topics
+In this second meeting, we have passed a couple of hours trying to create a database using Atlas MongoDB and trying to connect that database to our project. We still have to work on linking the frontend and backend of this project. 
+## Official Meeting Document
+[Meeting_Documentation_4 (1).docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/10866058/Meeting_Documentation_4.1.docx)
+# Meeting 5 - 2023/02/16
+## Participants: Lara Louka - Michel Kandalaft - Ryan Kattoura - Sophie Hajjar
+## Duration: 120 min
+## Topics
+In this last meeting, we have started by implementing the Job Postings on the Welcome Page of the website as well as implementing the design of the Login Page. We have also checked the final requirements that we needed to have for the deliverables of Sprint #2 and finalized the meeting documentation for this sprint as well as discussing our plan for the next sprints. 
+## Official Meeting Document
+[Meeting_Documentation_5.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/10866066/Meeting_Documentation_5.docx)
