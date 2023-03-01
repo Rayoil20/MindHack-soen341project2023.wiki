@@ -20,3 +20,4 @@ In this second meeting, we have finalized the required documents that we have to
 ## Topics
 ## Outputs
 ## Official Meeting Document
+[Meeting_Documentation_3.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/10866035/Meeting_Documentation_3.docx)
