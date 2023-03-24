@@ -33,3 +33,8 @@ In this second meeting, we have passed a couple of hours trying to create a data
 In this last meeting, we have started by implementing the Job Postings on the Welcome Page of the website as well as implementing the design of the Login Page. We have also checked the final requirements that we needed to have for the deliverables of Sprint #2 and finalized the meeting documentation for this sprint as well as discussing our plan for the next sprints. 
 ## Official Meeting Document
 [Meeting_Documentation_5.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/10866066/Meeting_Documentation_5.docx)
+# Meeting 6 - 2023/03/10
+## Participants: Lara Louka - Michel Kandalaft - Ryan Kattoura - Sophie Hajjar
+## Duration: 60 minutes
+## Topics
+This meeting was mainly focused on splitting the multiple features that we needed to implement among us as well as making sure that all the installs on the terminal have been made. We have also edited the issues page by adding a new label (frontend and backend) as well as assigning each issue to a member. Finally, we have double checked the past issues and made sure that everything was completed regarding those and closed the ones that were done. 
