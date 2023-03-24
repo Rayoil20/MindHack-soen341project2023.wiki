@@ -38,5 +38,6 @@ In this last meeting, we have started by implementing the Job Postings on the We
 ## Duration: 60 minutes
 ## Topics
 This meeting was mainly focused on splitting the multiple features that we needed to implement among us as well as making sure that all the installs on the terminal have been made. We have also edited the issues page by adding a new label (frontend and backend) as well as assigning each issue to a member. Finally, we have double checked the past issues and made sure that everything was completed regarding those and closed the ones that were done.
-## Official Meeting Document 
-[Sprint 3- Meeting #6.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/11057456/Sprint.3-.Meeting.6.docx)
+## Official Meeting Document
+[Sprint 3 - Meeting #6.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/11057478/Sprint.3.-.Meeting.6.docx)
+
