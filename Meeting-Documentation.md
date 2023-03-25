@@ -40,4 +40,16 @@ In this last meeting, we have started by implementing the Job Postings on the We
 This meeting was mainly focused on splitting the multiple features that we needed to implement among us as well as making sure that all the installs on the terminal have been made. We have also edited the issues page by adding a new label (frontend and backend) as well as assigning each issue to a member. Finally, we have double checked the past issues and made sure that everything was completed regarding those and closed the ones that were done.
 ## Official Meeting Document
 [Sprint 3 - Meeting #6.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/11057478/Sprint.3.-.Meeting.6.docx)
-
+# Meeting 7 - 2023/03/18
+## Participants: All Members
+## Duration: 60 minutes
+## Topics
+During this meeting, we have reviewed what each and one of us has completed throughout the week for each core feature.  Following the review, we have checked certain bugs that caused us some trouble during the coding process of some features. Moreover, during the meeting, we have fixed those bugs and made sure that the core features were implemented before the submission deadline for Sprint 3. 
+##Official Meeting Document
+[Sprint 3 - Meeting #7.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/11070335/Sprint.3.-.Meeting.7.docx)
+# Meeting 8 - 2023/03/25
+## Participants: Lara Louka - Michel Kandalaft - Ryan Kattoura - Sophie Hajjar
+## Duration: 45 minutes
+## Topics
+In this last meeting for Sprint 3, we have double checked all the points that were required for this sprint. We have reviewed the implementation of the core features that were required as well as reviewing the User Stories found under the Wiki Page. Furthermore, we have completed the documentation for the meeting minutes and made sure everything was well organized on the repository.
+[Sprint 3 - Meeting #8.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/11070336/Sprint.3.-.Meeting.8.docx)
