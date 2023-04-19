@@ -61,3 +61,10 @@ In this last meeting for Sprint 3, we have double checked all the points that we
 This meeting was divided into two main parts. We have started by discussing what we would need to do to meet the requirements of sprint 4 as well as double checking the implemented code that was required for Sprint 3. After checking the code and approving the implementation, we have created multiple pull requests to therefore merge the branch in question to the main branch.
 ## Official Meeting Document
 [Sprint 4 - Meeting #9.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/11276102/Sprint.4.-.Meeting.9.docx)
+# Meeting 10 - 2023/04/04
+## Participants: All Members
+## Duration: 60 minutes
+## Topics
+This meeting was mainly focused on trying to understand and fix the problems that occurred when trying to link both the front end and the back end of the project. During our testing, we had some trouble trying to retrieve CV’s after that it was submitted by the student. We have also conducted multiple tests to ensure that everything is working fine after implementing a new solution to that link, but we still weren’t able to retrieve the CV after its submission.
+## Official Meeting Document
+[Sprint 4 - Meeting #10.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/11277905/Sprint.4.-.Meeting.10.docx)
