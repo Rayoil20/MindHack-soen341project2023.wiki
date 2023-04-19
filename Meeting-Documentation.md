@@ -75,3 +75,10 @@ This meeting was mainly focused on trying to understand and fix the problems tha
 We met again to plan what we need to do for the project presentation. We started by separating the main topics of the presentation among ourselves as well as who’s presenting which parts. Once that was settled, we each started completing our parts so that the day before the presentation, we are able to format the presentation by merging all the parts together.
 ## Official Meeting Document
 [Sprint 4 - Meeting #11.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/11278015/Sprint.4.-.Meeting.11.docx)
+# Meeting 12 - 2023/04/19
+## Participants : Lara Louka - Michel Kandalaft - Ryan Kattoura - Sophie Hajjar
+## Duration: 75 minutes
+## Topics
+In this last meeting, we checked all our implementation and made sure that the project’s repository was well organized and complete. We have also completed all the necessary documentation for this sprint. Finally, to end this meeting, we have associated a task for each team member to complete for the final group report submission that we need to complete. 
+## Official Meeting Document
+[Sprint 4 - Meeting #12.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/11278324/Sprint.4.-.Meeting.12.docx)
