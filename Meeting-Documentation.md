@@ -68,3 +68,10 @@ This meeting was divided into two main parts. We have started by discussing what
 This meeting was mainly focused on trying to understand and fix the problems that occurred when trying to link both the front end and the back end of the project. During our testing, we had some trouble trying to retrieve CV’s after that it was submitted by the student. We have also conducted multiple tests to ensure that everything is working fine after implementing a new solution to that link, but we still weren’t able to retrieve the CV after its submission.
 ## Official Meeting Document
 [Sprint 4 - Meeting #10.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/11277905/Sprint.4.-.Meeting.10.docx)
+# Meeting 11 - 2023/04/10
+## Participants: Lara Louka - Michel Kandalaft - Ryan Kattoura - Sophie Hajjar
+## Duration: 120 minutes
+## Topics
+We met again to plan what we need to do for the project presentation. We started by separating the main topics of the presentation among ourselves as well as who’s presenting which parts. Once that was settled, we each started completing our parts so that the day before the presentation, we are able to format the presentation by merging all the parts together.
+## Official Meeting Document
+[Sprint 4 - Meeting #11.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/11278015/Sprint.4.-.Meeting.11.docx)
