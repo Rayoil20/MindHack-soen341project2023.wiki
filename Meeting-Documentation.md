@@ -54,3 +54,10 @@ During this meeting, we have reviewed what each and one of us has completed thro
 In this last meeting for Sprint 3, we have double checked all the points that were required for this sprint. We have reviewed the implementation of the core features that were required as well as reviewing the User Stories found under the Wiki Page. Furthermore, we have completed the documentation for the meeting minutes and made sure everything was well organized on the repository.
 ## Official Meeting Document
 [Sprint 3 - Meeting #8.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/11070336/Sprint.3.-.Meeting.8.docx)
+# Meeting 9 - 2023/03/27
+## Participants: Lara Louka - Michel Kandalaft - Ryan Kattoura - Sophie Hajjar
+## Duration: 60 minutes
+## Topics
+This meeting was divided into two main parts. We have started by discussing what we would need to do to meet the requirements of sprint 4 as well as double checking the implemented code that was required for Sprint 3. After checking the code and approving the implementation, we have created multiple pull requests to therefore merge the branch in question to the main branch.
+## Official Meeting Document
+[Sprint 4 - Meeting #9.docx](https://github.com/Rayoil20/MindHack-soen341project2023/files/11276102/Sprint.4.-.Meeting.9.docx)
